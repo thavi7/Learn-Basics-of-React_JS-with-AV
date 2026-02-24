@@ -1,0 +1,24 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+ 
+}
+
+body{
+  width: 100%;
+  height: 100vh;
+  background-color: black;
+
+}
+h1{
+   color: white;
+   margin: 35px;
+}
+button{
+  margin: 35px;
+  padding: 15px;
+  width: 250px;
+  height: 90px;
+  border-radius: 15px;
+}

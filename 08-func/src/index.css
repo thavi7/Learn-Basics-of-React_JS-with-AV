@@ -1,0 +1,9 @@
+.page1{
+  height: 100vh;width: 100%;background-color: green;
+}
+.page2{
+  height: 100vh;width: 100%;background-color: rgb(211, 7, 7);
+}
+.page3{
+  height: 100vh;width: 100%;background-color: rgb(54, 16, 241);
+}
